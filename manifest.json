@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Devil Dash",
+  "version": "1.0",
+  "description": "Endless runner with a little devil!",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/devil.png",
+      "48": "assets/devil.png",
+      "128": "assets/devil.png"
+    }
+  },
+  "permissions": []
+}
